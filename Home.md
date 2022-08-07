@@ -4,5 +4,5 @@ Player ratings are calculated via the [Glicko Rating System](https://en.wikipedi
 
 ## Contents
 
-- [API]()
+- [API](https://github.com/mikinty/game-ratings/wiki/API)
 - [Design]()
